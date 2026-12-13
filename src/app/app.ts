@@ -36,7 +36,7 @@ export class App {
     );
 
   protected readonly navLinks = [
-    { href: '#quem-somos', label: 'Quem Somos' },
+    { href: '#quem-somos', label: 'Quem Sou' },
     { href: '#metodo', label: 'Método' },
     { href: '#calculadora', label: 'Calculadora' },
     { href: '#atletas', label: 'Atletas' },

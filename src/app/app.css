@@ -515,7 +515,9 @@
 
 .profile-photo {
   width: 100%;
-  aspect-ratio: 3 / 4;
+  max-width: 420px;
+  margin-inline: auto;
+  aspect-ratio: 9 / 16;
   display: block;
   background: #080808;
   border: 1px solid rgba(227, 27, 35, 0.35);
@@ -1319,13 +1321,17 @@
   }
 
   .profile-photo {
-    aspect-ratio: auto;
-    min-height: 100%;
-    align-self: stretch;
+    aspect-ratio: 9 / 16;
+    max-width: none;
+    align-self: center;
+  }
+
+  .profile-body {
+    align-self: center;
   }
 
   .profile-img {
-    object-position: center center;
+    object-position: center top;
   }
 
   .section-head h2 {

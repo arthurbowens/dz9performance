@@ -351,6 +351,16 @@
   text-transform: uppercase;
 }
 
+.hero-team {
+  margin: 0.7rem 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(0.8rem, 2.8vw, 1.05rem);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.75);
+}
+
 .hero-slogan {
   margin: 0.85rem 0 0;
   font-family: var(--font-display);
@@ -484,6 +494,8 @@
 .team-grid {
   display: grid;
   gap: 1.35rem;
+  max-width: 760px;
+  margin-inline: auto;
 }
 
 .profile-card {
@@ -1296,7 +1308,7 @@
   }
 
   .team-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
   }
 
   .profile-card {

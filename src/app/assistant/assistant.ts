@@ -10,7 +10,6 @@ type FieldKey =
   | 'gymSchedule'
   | 'frequency'
   | 'modality'
-  | 'trainer'
   | 'medical'
   | 'difficulty';
 
@@ -151,14 +150,6 @@ export class Assistant {
       validate: (v) => (v.trim().length < 2 ? 'Escolha a modalidade de atendimento.' : null),
     },
     {
-      key: 'trainer',
-      placeholder: 'Preferência de treinador',
-      inputType: 'text',
-      preferOptions: true,
-      options: ['Treinador Thales', 'Treinadora Rafaela', 'Sem preferência'],
-      validate: (v) => (v.trim().length < 2 ? 'Escolha sua preferência de treinador.' : null),
-    },
-    {
       key: 'medical',
       placeholder: 'Ex: Nenhuma, ou descreva a restrição',
       inputType: 'text',
@@ -220,7 +211,7 @@ export class Assistant {
     this.showCustomInput.set(true);
     this.messages.set([
       this.botMessage(
-        'Oi! Somos da DZ9 Performance 🔥, e vamos te fazer uma anamnese bem prática, para te conhecer melhor e traçar o caminho mais específico para teu objetivo 🚀',
+        'Oi! Aqui é da DZ9 Performance 🔥, e vou te fazer uma anamnese bem prática, para te conhecer melhor e traçar o caminho mais específico para teu objetivo 🚀',
       ),
       this.botMessage('Sou o treinador Thales, como você se chama?'),
     ]);
@@ -319,8 +310,6 @@ export class Assistant {
         return 'Quantas vezes por semana você consegue treinar?';
       case 'modality':
         return `${name}, você tem preferência por qual modalidade de atendimento?`;
-      case 'trainer':
-        return 'Tem preferência por treinar com o treinador Thales, a treinadora Rafaela, ou sem preferência?';
       case 'medical':
         return 'Possui alguma restrição médica? Lesão ou dor que devemos considerar?';
       case 'difficulty':
@@ -356,11 +345,10 @@ export class Assistant {
       `Academia/horário: ${a.gymSchedule}`,
       `Frequência: ${a.frequency}`,
       `Modalidade: ${a.modality}`,
-      `Preferência de treinador: ${a.trainer}`,
       `Restrição médica: ${a.medical}`,
       `Maior dificuldade: ${a.difficulty}`,
       '',
-      'Quero iniciar o acompanhamento com a equipe.',
+      'Quero iniciar o acompanhamento com o Thales.',
     ].join('\n');
 
     const href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(summary)}`;

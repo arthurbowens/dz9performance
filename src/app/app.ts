@@ -45,16 +45,10 @@ export class App {
   ];
 
   protected readonly thalesCredentials = [
-    'Educação Física (PUCRS)',
-    'Atuação desde 2009',
-    '10 anos na preparação física da base do Grêmio',
-    'Especialista em performance e retorno pós-lesão',
-  ];
-
-  protected readonly rafaelaCredentials = [
-    'Bacharel em Educação Física',
-    'Ex-atleta de fisiculturismo',
-    'Foco em hipertrofia, emagrecimento e técnica',
+    'Bacharelado, licenciatura e pós-graduação em Educação Física (PUC-RS)',
+    'Foco em resultados, hipertrofia e emagrecimento',
+    '10 anos de preparação física no Grêmio Football Porto Alegrense',
+    'Experiência em performance e retorno pós-lesão',
   ];
 
   protected readonly pillars = [
